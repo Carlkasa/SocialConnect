@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SocialConnect</string>
+    <string name="contacts">通讯录</string>
+    <string name="messages">消息</string>
+    <string name="settings">设置</string>
+    <string name="add_contact">添加联系人</string>
+    <string name="search">搜索</string>
+    <string name="send">发送</string>
+    <string name="type_message">输入消息...</string>
+    <string name="contact_name">姓名</string>
+    <string name="contact_phone">手机号</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="confirm_delete">确认删除</string>
+    <string name="message_cannot_empty">消息不能为空</string>
+    <string name="contact_added">联系人已添加</string>
+    <string name="contact_exists">联系人已存在</string>
+    <string name="no_messages">暂无消息，发送第一条消息吧！</string>
+    <string name="you">我</string>
+</resources>
